@@ -1,0 +1,5591 @@
+[
+  {
+    "name": "이율예",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 1
+  },
+  {
+    "name": "이지영",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 2
+  },
+  {
+    "name": "김건우",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 3
+  },
+  {
+    "name": "조형우",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 4
+  },
+  {
+    "name": "김광현",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 5
+  },
+  {
+    "name": "고명준",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 6
+  },
+  {
+    "name": "김민",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 7
+  },
+  {
+    "name": "김민준",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "2004. 3. 20.",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 8
+  },
+  {
+    "name": "김민준",
+    "pos": "P",
+    "team": "SSG",
+    "note": "신인\n/ 2006.4.8.",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 9
+  },
+  {
+    "name": "김성현",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "플레잉코치",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 10
+  },
+  {
+    "name": "김성민",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 11
+  },
+  {
+    "name": "김수윤",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 12
+  },
+  {
+    "name": "김택형",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 13
+  },
+  {
+    "name": "김요셉",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 14
+  },
+  {
+    "name": "노경은",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 15
+  },
+  {
+    "name": "김태윤",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 16
+  },
+  {
+    "name": "문승원",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 17
+  },
+  {
+    "name": "문상준",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 18
+  },
+  {
+    "name": "박기호",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 19
+  },
+  {
+    "name": "박성한",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 20
+  },
+  {
+    "name": "박시후",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 21
+  },
+  {
+    "name": "석정우",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 22
+  },
+  {
+    "name": "박종훈",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 23
+  },
+  {
+    "name": "안상현",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 24
+  },
+  {
+    "name": "백승건",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 25
+  },
+  {
+    "name": "정준재",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 26
+  },
+  {
+    "name": "서진용",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 27
+  },
+  {
+    "name": "최윤석",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 28
+  },
+  {
+    "name": "신지환",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 29
+  },
+  {
+    "name": "최 정",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 30
+  },
+  {
+    "name": "송영진",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 31
+  },
+  {
+    "name": "현원회",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 32
+  },
+  {
+    "name": "이건욱",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 33
+  },
+  {
+    "name": "홍대인",
+    "pos": "IF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 34
+  },
+  {
+    "name": "이기순",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 35
+  },
+  {
+    "name": "김성욱",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 36
+  },
+  {
+    "name": "이로운",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 37
+  },
+  {
+    "name": "김재환",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 38
+  },
+  {
+    "name": "윤태현",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 39
+  },
+  {
+    "name": "김창평",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 40
+  },
+  {
+    "name": "장지훈",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 41
+  },
+  {
+    "name": "류효승",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 42
+  },
+  {
+    "name": "전영준",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 43
+  },
+  {
+    "name": "박지환",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 44
+  },
+  {
+    "name": "정동윤",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 45
+  },
+  {
+    "name": "에레디아",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 46
+  },
+  {
+    "name": "조병현",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 47
+  },
+  {
+    "name": "오태곤",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 48
+  },
+  {
+    "name": "조요한",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 49
+  },
+  {
+    "name": "이승민",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 50
+  },
+  {
+    "name": "천범석",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 51
+  },
+  {
+    "name": "이정범",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 52
+  },
+  {
+    "name": "최민준",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 53
+  },
+  {
+    "name": "임근우",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 54
+  },
+  {
+    "name": "한두솔",
+    "pos": "P",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 55
+  },
+  {
+    "name": "장재율",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 56
+  },
+  {
+    "name": "타케다",
+    "pos": "P",
+    "team": "SSG",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 57
+  },
+  {
+    "name": "채현우",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 58
+  },
+  {
+    "name": "베니지아노",
+    "pos": "P",
+    "team": "SSG",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 59
+  },
+  {
+    "name": "최준우",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 60
+  },
+  {
+    "name": "화이트",
+    "pos": "P",
+    "team": "SSG",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 61
+  },
+  {
+    "name": "최지훈",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 62
+  },
+  {
+    "name": "김규민",
+    "pos": "C",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 63
+  },
+  {
+    "name": "하재훈",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 64
+  },
+  {
+    "name": "김민식",
+    "pos": "C",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 65
+  },
+  {
+    "name": "한유섬",
+    "pos": "OF",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 66
+  },
+  {
+    "name": "신범수",
+    "pos": "C",
+    "team": "SSG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 67
+  },
+  {
+    "name": "권민규",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 68
+  },
+  {
+    "name": "최재훈",
+    "pos": "C",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 69
+  },
+  {
+    "name": "김도빈",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 70
+  },
+  {
+    "name": "허관회",
+    "pos": "C",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 71
+  },
+  {
+    "name": "김민우",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 72
+  },
+  {
+    "name": "허인서",
+    "pos": "C",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 73
+  },
+  {
+    "name": "김범준",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 74
+  },
+  {
+    "name": "강백호",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 75
+  },
+  {
+    "name": "김서현",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 76
+  },
+  {
+    "name": "권현규",
+    "pos": "IF",
+    "team": "한화",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 77
+  },
+  {
+    "name": "김종수",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 78
+  },
+  {
+    "name": "노시환",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 79
+  },
+  {
+    "name": "류현진",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 80
+  },
+  {
+    "name": "박정현",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 81
+  },
+  {
+    "name": "문동주",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 82
+  },
+  {
+    "name": "배승수",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 83
+  },
+  {
+    "name": "박상원",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 84
+  },
+  {
+    "name": "심우준",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 85
+  },
+  {
+    "name": "박재규",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 86
+  },
+  {
+    "name": "이도윤",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 87
+  },
+  {
+    "name": "박준영",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 88
+  },
+  {
+    "name": "이승현",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 89
+  },
+  {
+    "name": "배민서",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 90
+  },
+  {
+    "name": "정민규",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 91
+  },
+  {
+    "name": "엄상백",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 92
+  },
+  {
+    "name": "채은성",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 93
+  },
+  {
+    "name": "에르난데스",
+    "pos": "P",
+    "team": "한화",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 94
+  },
+  {
+    "name": "최원준",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 95
+  },
+  {
+    "name": "왕옌청",
+    "pos": "P",
+    "team": "한화",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 96
+  },
+  {
+    "name": "최유빈",
+    "pos": "IF",
+    "team": "한화",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 97
+  },
+  {
+    "name": "양수호",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 98
+  },
+  {
+    "name": "하주석",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 99
+  },
+  {
+    "name": "원종혁",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 100
+  },
+  {
+    "name": "한지윤",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 101
+  },
+  {
+    "name": "윤산흠",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 102
+  },
+  {
+    "name": "황영묵",
+    "pos": "IF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 103
+  },
+  {
+    "name": "이민우",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 104
+  },
+  {
+    "name": "권광민",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 105
+  },
+  {
+    "name": "이상규",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 106
+  },
+  {
+    "name": "김태연",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 107
+  },
+  {
+    "name": "정우주",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 108
+  },
+  {
+    "name": "문현빈",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 109
+  },
+  {
+    "name": "정이황",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 110
+  },
+  {
+    "name": "손아섭",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 111
+  },
+  {
+    "name": "조동욱",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 112
+  },
+  {
+    "name": "오재원",
+    "pos": "OF",
+    "team": "한화",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 113
+  },
+  {
+    "name": "주현상",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 114
+  },
+  {
+    "name": "유로결",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 115
+  },
+  {
+    "name": "하동준",
+    "pos": "P",
+    "team": "한화",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 116
+  },
+  {
+    "name": "유민",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 117
+  },
+  {
+    "name": "한서구",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 118
+  },
+  {
+    "name": "이민재",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 119
+  },
+  {
+    "name": "화이트",
+    "pos": "P",
+    "team": "한화",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 120
+  },
+  {
+    "name": "이원석",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 121
+  },
+  {
+    "name": "황준서",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 122
+  },
+  {
+    "name": "이진영",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 123
+  },
+  {
+    "name": "박상언",
+    "pos": "C",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 124
+  },
+  {
+    "name": "임종찬",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 125
+  },
+  {
+    "name": "강건우",
+    "pos": "P",
+    "team": "한화",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 126
+  },
+  {
+    "name": "이재원",
+    "pos": "C",
+    "team": "한화",
+    "note": "플레잉코치",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 127
+  },
+  {
+    "name": "최인호",
+    "pos": "OF",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 128
+  },
+  {
+    "name": "강재민",
+    "pos": "P",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 129
+  },
+  {
+    "name": "장규현",
+    "pos": "C",
+    "team": "한화",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 130
+  },
+  {
+    "name": "페라자",
+    "pos": "OF",
+    "team": "한화",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 131
+  },
+  {
+    "name": "조원태",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 132
+  },
+  {
+    "name": "조건희",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 133
+  },
+  {
+    "name": "최지명",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 134
+  },
+  {
+    "name": "권우준",
+    "pos": "P",
+    "team": "LG",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 135
+  },
+  {
+    "name": "치리노스",
+    "pos": "P",
+    "team": "LG",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 136
+  },
+  {
+    "name": "김강률",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 137
+  },
+  {
+    "name": "톨허스트",
+    "pos": "P",
+    "team": "LG",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 138
+  },
+  {
+    "name": "김동현",
+    "pos": "P",
+    "team": "LG",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 139
+  },
+  {
+    "name": "함덕주",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 140
+  },
+  {
+    "name": "김대현",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 141
+  },
+  {
+    "name": "김민수",
+    "pos": "C",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 142
+  },
+  {
+    "name": "김영우",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 143
+  },
+  {
+    "name": "김준태",
+    "pos": "C",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 144
+  },
+  {
+    "name": "김유영",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 145
+  },
+  {
+    "name": "박동원",
+    "pos": "C",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 146
+  },
+  {
+    "name": "김주온",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 147
+  },
+  {
+    "name": "이주헌",
+    "pos": "C",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 148
+  },
+  {
+    "name": "김진성",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 149
+  },
+  {
+    "name": "구본혁",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 150
+  },
+  {
+    "name": "김진수",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 151
+  },
+  {
+    "name": "김성진",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 152
+  },
+  {
+    "name": "박명근",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 153
+  },
+  {
+    "name": "김정율",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 154
+  },
+  {
+    "name": "박시원",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 155
+  },
+  {
+    "name": "문보경",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 156
+  },
+  {
+    "name": "박준성",
+    "pos": "P",
+    "team": "LG",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 157
+  },
+  {
+    "name": "문정빈",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 158
+  },
+  {
+    "name": "배재준",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 159
+  },
+  {
+    "name": "손용준",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 160
+  },
+  {
+    "name": "백승현",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 161
+  },
+  {
+    "name": "신민재",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 162
+  },
+  {
+    "name": "성동현",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 163
+  },
+  {
+    "name": "오스틴",
+    "pos": "IF",
+    "team": "LG",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 164
+  },
+  {
+    "name": "손주영",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 165
+  },
+  {
+    "name": "오지환",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 166
+  },
+  {
+    "name": "송승기",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 167
+  },
+  {
+    "name": "이영빈",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 168
+  },
+  {
+    "name": "양우진",
+    "pos": "P",
+    "team": "LG",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 169
+  },
+  {
+    "name": "천성호",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 170
+  },
+  {
+    "name": "우강훈",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 171
+  },
+  {
+    "name": "추세현",
+    "pos": "IF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 172
+  },
+  {
+    "name": "우명현",
+    "pos": "P",
+    "team": "LG",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 173
+  },
+  {
+    "name": "김주성",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 174
+  },
+  {
+    "name": "웰스",
+    "pos": "P",
+    "team": "LG",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 175
+  },
+  {
+    "name": "김현종",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 176
+  },
+  {
+    "name": "유영찬",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 177
+  },
+  {
+    "name": "문성주",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 178
+  },
+  {
+    "name": "이민호",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 179
+  },
+  {
+    "name": "박관우",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 180
+  },
+  {
+    "name": "이우찬",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 181
+  },
+  {
+    "name": "박해민",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 182
+  },
+  {
+    "name": "이정용",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 183
+  },
+  {
+    "name": "서영준",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 184
+  },
+  {
+    "name": "이지강",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 185
+  },
+  {
+    "name": "송찬의",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 186
+  },
+  {
+    "name": "임찬규",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 187
+  },
+  {
+    "name": "이재원",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 188
+  },
+  {
+    "name": "장시환",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 189
+  },
+  {
+    "name": "최원영",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 190
+  },
+  {
+    "name": "장현식",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 191
+  },
+  {
+    "name": "함창건",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 192
+  },
+  {
+    "name": "정우영",
+    "pos": "P",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 193
+  },
+  {
+    "name": "홍창기",
+    "pos": "OF",
+    "team": "LG",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 194
+  },
+  {
+    "name": "이진우",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 195
+  },
+  {
+    "name": "장재혁",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 196
+  },
+  {
+    "name": "전상현",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 197
+  },
+  {
+    "name": "정찬화",
+    "pos": "C",
+    "team": "KIA",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 198
+  },
+  {
+    "name": "정해영",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 199
+  },
+  {
+    "name": "조상우",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 200
+  },
+  {
+    "name": "최지민",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 201
+  },
+  {
+    "name": "한재승",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 202
+  },
+  {
+    "name": "홍건희",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 203
+  },
+  {
+    "name": "홍민규",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 204
+  },
+  {
+    "name": "황동하",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 205
+  },
+  {
+    "name": "김태군",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 206
+  },
+  {
+    "name": "주효상",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 207
+  },
+  {
+    "name": "곽도규",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 208
+  },
+  {
+    "name": "한준수",
+    "pos": "C",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 209
+  },
+  {
+    "name": "김건국",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 210
+  },
+  {
+    "name": "김규성",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 211
+  },
+  {
+    "name": "김기훈",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 212
+  },
+  {
+    "name": "김도영",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 213
+  },
+  {
+    "name": "김대유",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 214
+  },
+  {
+    "name": "김선빈",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 215
+  },
+  {
+    "name": "김도현",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 216
+  },
+  {
+    "name": "데일",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 217
+  },
+  {
+    "name": "김범수",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 218
+  },
+  {
+    "name": "박민",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 219
+  },
+  {
+    "name": "김사윤",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 220
+  },
+  {
+    "name": "박상준",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 221
+  },
+  {
+    "name": "김시훈",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 222
+  },
+  {
+    "name": "변우혁",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 223
+  },
+  {
+    "name": "김정엽",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 224
+  },
+  {
+    "name": "오선우",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 225
+  },
+  {
+    "name": "김태형",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 226
+  },
+  {
+    "name": "윤도현",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 227
+  },
+  {
+    "name": "김현수",
+    "pos": "P",
+    "team": "KIA",
+    "note": "2000. 7. 10.",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 228
+  },
+  {
+    "name": "이호연",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 229
+  },
+  {
+    "name": "정현창",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 230
+  },
+  {
+    "name": "네일",
+    "pos": "P",
+    "team": "KIA",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 231
+  },
+  {
+    "name": "최정용",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 232
+  },
+  {
+    "name": "성영탁",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 233
+  },
+  {
+    "name": "황대인",
+    "pos": "IF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 234
+  },
+  {
+    "name": "양현종",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 235
+  },
+  {
+    "name": "고종욱",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 236
+  },
+  {
+    "name": "올러",
+    "pos": "P",
+    "team": "KIA",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 237
+  },
+  {
+    "name": "김민규",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 238
+  },
+  {
+    "name": "유지성",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 239
+  },
+  {
+    "name": "김석환",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 240
+  },
+  {
+    "name": "윤영철",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 241
+  },
+  {
+    "name": "김호령",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 242
+  },
+  {
+    "name": "윤중현",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 243
+  },
+  {
+    "name": "나성범",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 244
+  },
+  {
+    "name": "이도현",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 245
+  },
+  {
+    "name": "박재현",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 246
+  },
+  {
+    "name": "이성원",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 247
+  },
+  {
+    "name": "박정우",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 248
+  },
+  {
+    "name": "이의리",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 249
+  },
+  {
+    "name": "이창진",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 250
+  },
+  {
+    "name": "이준영",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 251
+  },
+  {
+    "name": "정해원",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 252
+  },
+  {
+    "name": "이태양",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 253
+  },
+  {
+    "name": "카스트로",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 254
+  },
+  {
+    "name": "이형범",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 255
+  },
+  {
+    "name": "한승연",
+    "pos": "OF",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 256
+  },
+  {
+    "name": "이호민",
+    "pos": "P",
+    "team": "KIA",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 257
+  },
+  {
+    "name": "한현희",
+    "pos": "C",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 258
+  },
+  {
+    "name": "현도훈",
+    "pos": "C",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 259
+  },
+  {
+    "name": "홍민기",
+    "pos": "C",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 260
+  },
+  {
+    "name": "박재엽",
+    "pos": "C",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 261
+  },
+  {
+    "name": "손성빈",
+    "pos": "C",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 262
+  },
+  {
+    "name": "유강남",
+    "pos": "C",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 263
+  },
+  {
+    "name": "구승민",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 264
+  },
+  {
+    "name": "정문혁",
+    "pos": "C",
+    "team": "롯데",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 265
+  },
+  {
+    "name": "김강현",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 266
+  },
+  {
+    "name": "정보근",
+    "pos": "C",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 267
+  },
+  {
+    "name": "김상수",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 268
+  },
+  {
+    "name": "고승민",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 269
+  },
+  {
+    "name": "김영준",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 270
+  },
+  {
+    "name": "김민성",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 271
+  },
+  {
+    "name": "김원중",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 272
+  },
+  {
+    "name": "김세민",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 273
+  },
+  {
+    "name": "김진욱",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 274
+  },
+  {
+    "name": "나승엽",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 275
+  },
+  {
+    "name": "나균안",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 276
+  },
+  {
+    "name": "노진혁",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 277
+  },
+  {
+    "name": "박세웅",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 278
+  },
+  {
+    "name": "박승욱",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 279
+  },
+  {
+    "name": "박세진",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 280
+  },
+  {
+    "name": "박찬형",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 281
+  },
+  {
+    "name": "박시영",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 282
+  },
+  {
+    "name": "이서준",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 283
+  },
+  {
+    "name": "박정민",
+    "pos": "P",
+    "team": "롯데",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 284
+  },
+  {
+    "name": "이태경",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 285
+  },
+  {
+    "name": "박준우",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 286
+  },
+  {
+    "name": "이호준",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 287
+  },
+  {
+    "name": "박진",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 288
+  },
+  {
+    "name": "전민재",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 289
+  },
+  {
+    "name": "송재영",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 290
+  },
+  {
+    "name": "최항",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 291
+  },
+  {
+    "name": "신동건",
+    "pos": "P",
+    "team": "롯데",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 292
+  },
+  {
+    "name": "한동희",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 293
+  },
+  {
+    "name": "로드리게스",
+    "pos": "P",
+    "team": "롯데",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 294
+  },
+  {
+    "name": "한태양",
+    "pos": "IF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 295
+  },
+  {
+    "name": "윤성빈",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 296
+  },
+  {
+    "name": "김동혁",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 297
+  },
+  {
+    "name": "이민석",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 298
+  },
+  {
+    "name": "김동현",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 299
+  },
+  {
+    "name": "이영재",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 300
+  },
+  {
+    "name": "김한홀",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 301
+  },
+  {
+    "name": "이준서",
+    "pos": "P",
+    "team": "롯데",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 302
+  },
+  {
+    "name": "레이예스",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 303
+  },
+  {
+    "name": "이진하",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 304
+  },
+  {
+    "name": "손호영",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 305
+  },
+  {
+    "name": "정성종",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 306
+  },
+  {
+    "name": "신윤후",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 307
+  },
+  {
+    "name": "정철원",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 308
+  },
+  {
+    "name": "윤동희",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 309
+  },
+  {
+    "name": "정현수",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 310
+  },
+  {
+    "name": "장두성",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 311
+  },
+  {
+    "name": "비슬리",
+    "pos": "P",
+    "team": "롯데",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 312
+  },
+  {
+    "name": "전준우",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 313
+  },
+  {
+    "name": "최이준",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 314
+  },
+  {
+    "name": "조세진",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 315
+  },
+  {
+    "name": "최준용",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 316
+  },
+  {
+    "name": "황성빈",
+    "pos": "OF",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 317
+  },
+  {
+    "name": "최충연",
+    "pos": "P",
+    "team": "롯데",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 318
+  },
+  {
+    "name": "쿄야마",
+    "pos": "P",
+    "team": "롯데",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 319
+  },
+  {
+    "name": "김도환",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 320
+  },
+  {
+    "name": "김대호",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 321
+  },
+  {
+    "name": "김재성",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 322
+  },
+  {
+    "name": "김무신",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 323
+  },
+  {
+    "name": "박세혁",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 324
+  },
+  {
+    "name": "김상호",
+    "pos": "P",
+    "team": "삼성",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 325
+  },
+  {
+    "name": "박진우",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 326
+  },
+  {
+    "name": "김재윤",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 327
+  },
+  {
+    "name": "이병헌",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 328
+  },
+  {
+    "name": "김태훈(투)",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 329
+  },
+  {
+    "name": "장승현",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 330
+  },
+  {
+    "name": "매닝",
+    "pos": "P",
+    "team": "삼성",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 331
+  },
+  {
+    "name": "김영웅",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 332
+  },
+  {
+    "name": "미야지",
+    "pos": "P",
+    "team": "삼성",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 333
+  },
+  {
+    "name": "김재상",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 334
+  },
+  {
+    "name": "박용재",
+    "pos": "P",
+    "team": "삼성",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 335
+  },
+  {
+    "name": "디아즈",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 336
+  },
+  {
+    "name": "배찬승",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 337
+  },
+  {
+    "name": "류지혁",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 338
+  },
+  {
+    "name": "백정현",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 339
+  },
+  {
+    "name": "심재훈",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 340
+  },
+  {
+    "name": "양창섭",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 341
+  },
+  {
+    "name": "양우현",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 342
+  },
+  {
+    "name": "양현",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 343
+  },
+  {
+    "name": "이재현",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 344
+  },
+  {
+    "name": "원태인",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 345
+  },
+  {
+    "name": "이창용",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 346
+  },
+  {
+    "name": "육선엽",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 347
+  },
+  {
+    "name": "이해승",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 348
+  },
+  {
+    "name": "이승민",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 349
+  },
+  {
+    "name": "전병우",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 350
+  },
+  {
+    "name": "이승현(우)",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 351
+  },
+  {
+    "name": "차승준",
+    "pos": "IF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 352
+  },
+  {
+    "name": "이승현(좌)",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 353
+  },
+  {
+    "name": "구자욱",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 354
+  },
+  {
+    "name": "이재익",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 355
+  },
+  {
+    "name": "김성윤",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 356
+  },
+  {
+    "name": "이재희",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 357
+  },
+  {
+    "name": "김재혁",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 358
+  },
+  {
+    "name": "이호범",
+    "pos": "P",
+    "team": "삼성",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 359
+  },
+  {
+    "name": "김지찬",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 360
+  },
+  {
+    "name": "이호성",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 361
+  },
+  {
+    "name": "김태훈(타)",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 362
+  },
+  {
+    "name": "임기영",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 363
+  },
+  {
+    "name": "김헌곤",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 364
+  },
+  {
+    "name": "장찬희",
+    "pos": "P",
+    "team": "삼성",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 365
+  },
+  {
+    "name": "류승민",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 366
+  },
+  {
+    "name": "정민성",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 367
+  },
+  {
+    "name": "박승규",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 368
+  },
+  {
+    "name": "정재훈",
+    "pos": "P",
+    "team": "삼성",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 369
+  },
+  {
+    "name": "윤정빈",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 370
+  },
+  {
+    "name": "최원태",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 371
+  },
+  {
+    "name": "이성규",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 372
+  },
+  {
+    "name": "최지광",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 373
+  },
+  {
+    "name": "최형우",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 374
+  },
+  {
+    "name": "최하늘",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 375
+  },
+  {
+    "name": "함수호",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 376
+  },
+  {
+    "name": "홍원표",
+    "pos": "P",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 377
+  },
+  {
+    "name": "홍현빈",
+    "pos": "OF",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 378
+  },
+  {
+    "name": "후라도",
+    "pos": "P",
+    "team": "삼성",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 379
+  },
+  {
+    "name": "강민호",
+    "pos": "C",
+    "team": "삼성",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 380
+  },
+  {
+    "name": "김정운",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 381
+  },
+  {
+    "name": "조대현",
+    "pos": "C",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 382
+  },
+  {
+    "name": "문용익",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 383
+  },
+  {
+    "name": "한승택",
+    "pos": "C",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 384
+  },
+  {
+    "name": "박건우",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 385
+  },
+  {
+    "name": "강민성",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 386
+  },
+  {
+    "name": "박영현",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 387
+  },
+  {
+    "name": "권동진",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 388
+  },
+  {
+    "name": "박지훈",
+    "pos": "P",
+    "team": "KT",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 389
+  },
+  {
+    "name": "김건휘",
+    "pos": "IF",
+    "team": "KT",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 390
+  },
+  {
+    "name": "배제성",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 391
+  },
+  {
+    "name": "김상수",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 392
+  },
+  {
+    "name": "보쉴리",
+    "pos": "P",
+    "team": "KT",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 393
+  },
+  {
+    "name": "류현인",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 394
+  },
+  {
+    "name": "사우어",
+    "pos": "P",
+    "team": "KT",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 395
+  },
+  {
+    "name": "문상철",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 396
+  },
+  {
+    "name": "소형준",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 397
+  },
+  {
+    "name": "안인산",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 398
+  },
+  {
+    "name": "손동현",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 399
+  },
+  {
+    "name": "오서진",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 400
+  },
+  {
+    "name": "스기모토",
+    "pos": "P",
+    "team": "KT",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 401
+  },
+  {
+    "name": "오윤석",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 402
+  },
+  {
+    "name": "오원석",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 403
+  },
+  {
+    "name": "이강민",
+    "pos": "IF",
+    "team": "KT",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 404
+  },
+  {
+    "name": "우규민",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 405
+  },
+  {
+    "name": "임상우",
+    "pos": "IF",
+    "team": "KT",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 406
+  },
+  {
+    "name": "원상현",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 407
+  },
+  {
+    "name": "장준원",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 408
+  },
+  {
+    "name": "이상동",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 409
+  },
+  {
+    "name": "허경민",
+    "pos": "IF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 410
+  },
+  {
+    "name": "이원재",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 411
+  },
+  {
+    "name": "힐리어드",
+    "pos": "IF",
+    "team": "KT",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 412
+  },
+  {
+    "name": "이정현",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 413
+  },
+  {
+    "name": "김민혁",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 414
+  },
+  {
+    "name": "이채호",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 415
+  },
+  {
+    "name": "김현수",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 416
+  },
+  {
+    "name": "임준형",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 417
+  },
+  {
+    "name": "배정대",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 418
+  },
+  {
+    "name": "전용주",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 419
+  },
+  {
+    "name": "안치영",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 420
+  },
+  {
+    "name": "조이현",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 421
+  },
+  {
+    "name": "안현민",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 422
+  },
+  {
+    "name": "주권",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 423
+  },
+  {
+    "name": "유준규",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 424
+  },
+  {
+    "name": "강건",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 425
+  },
+  {
+    "name": "최동환",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 426
+  },
+  {
+    "name": "이재원",
+    "pos": "OF",
+    "team": "KT",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 427
+  },
+  {
+    "name": "고영표",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 428
+  },
+  {
+    "name": "한승혁",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 429
+  },
+  {
+    "name": "이정훈",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 430
+  },
+  {
+    "name": "고준혁",
+    "pos": "P",
+    "team": "KT",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 431
+  },
+  {
+    "name": "한차현",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 432
+  },
+  {
+    "name": "장진혁",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 433
+  },
+  {
+    "name": "권성준",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 434
+  },
+  {
+    "name": "강현우",
+    "pos": "C",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 435
+  },
+  {
+    "name": "최성민",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 436
+  },
+  {
+    "name": "김동현",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 437
+  },
+  {
+    "name": "김민석",
+    "pos": "C",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 438
+  },
+  {
+    "name": "최원준",
+    "pos": "OF",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 439
+  },
+  {
+    "name": "김민수",
+    "pos": "P",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 440
+  },
+  {
+    "name": "장성우",
+    "pos": "C",
+    "team": "KT",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 441
+  },
+  {
+    "name": "토다",
+    "pos": "C",
+    "team": "NC",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 442
+  },
+  {
+    "name": "김정호",
+    "pos": "C",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 443
+  },
+  {
+    "name": "김형준",
+    "pos": "C",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 444
+  },
+  {
+    "name": "신민우",
+    "pos": "C",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 445
+  },
+  {
+    "name": "구창모",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 446
+  },
+  {
+    "name": "안중열",
+    "pos": "C",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 447
+  },
+  {
+    "name": "김녹원",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 448
+  },
+  {
+    "name": "이희성",
+    "pos": "C",
+    "team": "NC",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 449
+  },
+  {
+    "name": "김영규",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 450
+  },
+  {
+    "name": "김건",
+    "pos": "IF",
+    "team": "NC",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 451
+  },
+  {
+    "name": "김재열",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 452
+  },
+  {
+    "name": "김주원",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 453
+  },
+  {
+    "name": "김진호",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 454
+  },
+  {
+    "name": "김한별",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 455
+  },
+  {
+    "name": "김태경",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 456
+  },
+  {
+    "name": "김휘집",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 457
+  },
+  {
+    "name": "김태훈",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 458
+  },
+  {
+    "name": "데이비슨",
+    "pos": "IF",
+    "team": "NC",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 459
+  },
+  {
+    "name": "류진욱",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 460
+  },
+  {
+    "name": "도태훈",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 461
+  },
+  {
+    "name": "목지훈",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 462
+  },
+  {
+    "name": "박민우",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 463
+  },
+  {
+    "name": "박지한",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 464
+  },
+  {
+    "name": "서호철",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 465
+  },
+  {
+    "name": "배재환",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 466
+  },
+  {
+    "name": "신재인",
+    "pos": "IF",
+    "team": "NC",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 467
+  },
+  {
+    "name": "손주환",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 468
+  },
+  {
+    "name": "오영수",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 469
+  },
+  {
+    "name": "신민혁",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 470
+  },
+  {
+    "name": "오태양",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 471
+  },
+  {
+    "name": "신영우",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 472
+  },
+  {
+    "name": "윤준혁",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 473
+  },
+  {
+    "name": "원종해",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 474
+  },
+  {
+    "name": "최정원",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 475
+  },
+  {
+    "name": "이세민",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 476
+  },
+  {
+    "name": "한재환",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 477
+  },
+  {
+    "name": "이재학",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 478
+  },
+  {
+    "name": "허윤",
+    "pos": "IF",
+    "team": "NC",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 479
+  },
+  {
+    "name": "이준혁",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 480
+  },
+  {
+    "name": "홍종표",
+    "pos": "IF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 481
+  },
+  {
+    "name": "임정호",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 482
+  },
+  {
+    "name": "고승완",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 483
+  },
+  {
+    "name": "임지민",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 484
+  },
+  {
+    "name": "고준휘",
+    "pos": "OF",
+    "team": "NC",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 485
+  },
+  {
+    "name": "정구범",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 486
+  },
+  {
+    "name": "권희동",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 487
+  },
+  {
+    "name": "전사민",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 488
+  },
+  {
+    "name": "박건우",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 489
+  },
+  {
+    "name": "조민석",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 490
+  },
+  {
+    "name": "박시원",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 491
+  },
+  {
+    "name": "최성영",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 492
+  },
+  {
+    "name": "오장한",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 493
+  },
+  {
+    "name": "최요한",
+    "pos": "P",
+    "team": "NC",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 494
+  },
+  {
+    "name": "이우성",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 495
+  },
+  {
+    "name": "최우석",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 496
+  },
+  {
+    "name": "천재환",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 497
+  },
+  {
+    "name": "하준영",
+    "pos": "P",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 498
+  },
+  {
+    "name": "한석현",
+    "pos": "OF",
+    "team": "NC",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 499
+  },
+  {
+    "name": "라일리",
+    "pos": "P",
+    "team": "NC",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 500
+  },
+  {
+    "name": "테일러",
+    "pos": "P",
+    "team": "NC",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 501
+  },
+  {
+    "name": "곽빈",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 502
+  },
+  {
+    "name": "플렉센",
+    "pos": "P",
+    "team": "두산",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 503
+  },
+  {
+    "name": "김명신",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 504
+  },
+  {
+    "name": "김기연",
+    "pos": "C",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 505
+  },
+  {
+    "name": "김민규",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 506
+  },
+  {
+    "name": "류현준",
+    "pos": "C",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 507
+  },
+  {
+    "name": "김유성",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 508
+  },
+  {
+    "name": "박민준",
+    "pos": "C",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 509
+  },
+  {
+    "name": "김정우",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 510
+  },
+  {
+    "name": "양의지",
+    "pos": "C",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 511
+  },
+  {
+    "name": "김지윤",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 512
+  },
+  {
+    "name": "윤준호",
+    "pos": "C",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 513
+  },
+  {
+    "name": "김택연",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 514
+  },
+  {
+    "name": "강승호",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 515
+  },
+  {
+    "name": "김한중",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 516
+  },
+  {
+    "name": "김동준",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 517
+  },
+  {
+    "name": "김호준",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 518
+  },
+  {
+    "name": "김민혁",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 519
+  },
+  {
+    "name": "박신지",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 520
+  },
+  {
+    "name": "박계범",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 521
+  },
+  {
+    "name": "박정수",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 522
+  },
+  {
+    "name": "박준순",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 523
+  },
+  {
+    "name": "박치국",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 524
+  },
+  {
+    "name": "박지훈",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 525
+  },
+  {
+    "name": "서준오",
+    "pos": "P",
+    "team": "두산",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 526
+  },
+  {
+    "name": "박찬호",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 527
+  },
+  {
+    "name": "양재훈",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 528
+  },
+  {
+    "name": "심건보",
+    "pos": "IF",
+    "team": "두산",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 529
+  },
+  {
+    "name": "윤태호",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 530
+  },
+  {
+    "name": "안재석",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 531
+  },
+  {
+    "name": "이교훈",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 532
+  },
+  {
+    "name": "양석환",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 533
+  },
+  {
+    "name": "이병헌",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 534
+  },
+  {
+    "name": "오명진",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 535
+  },
+  {
+    "name": "이영하",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 536
+  },
+  {
+    "name": "이유찬",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 537
+  },
+  {
+    "name": "이용찬",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 538
+  },
+  {
+    "name": "임종성",
+    "pos": "IF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 539
+  },
+  {
+    "name": "이주엽",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 540
+  },
+  {
+    "name": "김대한",
+    "pos": "OF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 541
+  },
+  {
+    "name": "이주호",
+    "pos": "P",
+    "team": "두산",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 542
+  },
+  {
+    "name": "김민석",
+    "pos": "OF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 543
+  },
+  {
+    "name": "잭로그",
+    "pos": "P",
+    "team": "두산",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 544
+  },
+  {
+    "name": "김인태",
+    "pos": "OF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 545
+  },
+  {
+    "name": "최민석",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 546
+  },
+  {
+    "name": "김주오",
+    "pos": "OF",
+    "team": "두산",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 547
+  },
+  {
+    "name": "최승용",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 548
+  },
+  {
+    "name": "신우열",
+    "pos": "OF",
+    "team": "두산",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 549
+  },
+  {
+    "name": "최우인",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 550
+  },
+  {
+    "name": "전다민",
+    "pos": "OF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 551
+  },
+  {
+    "name": "최원준",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 552
+  },
+  {
+    "name": "정수빈",
+    "pos": "OF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 553
+  },
+  {
+    "name": "최종인",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 554
+  },
+  {
+    "name": "조수행",
+    "pos": "OF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 555
+  },
+  {
+    "name": "최주형",
+    "pos": "P",
+    "team": "두산",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 556
+  },
+  {
+    "name": "카메론",
+    "pos": "OF",
+    "team": "두산",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 557
+  },
+  {
+    "name": "최준호",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 558
+  },
+  {
+    "name": "홍성호",
+    "pos": "OF",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 559
+  },
+  {
+    "name": "최지강",
+    "pos": "P",
+    "team": "두산",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 560
+  },
+  {
+    "name": "타무라",
+    "pos": "P",
+    "team": "두산",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 561
+  },
+  {
+    "name": "박정훈",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 562
+  },
+  {
+    "name": "김웅빈",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 563
+  },
+  {
+    "name": "박주성",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 564
+  },
+  {
+    "name": "김지석",
+    "pos": "C",
+    "team": "키움",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 565
+  },
+  {
+    "name": "박준현",
+    "pos": "P",
+    "team": "키움",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 566
+  },
+  {
+    "name": "김태진",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 567
+  },
+  {
+    "name": "박지성",
+    "pos": "P",
+    "team": "키움",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 568
+  },
+  {
+    "name": "박한결",
+    "pos": "C",
+    "team": "키움",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 569
+  },
+  {
+    "name": "박진형",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 570
+  },
+  {
+    "name": "서건창",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 571
+  },
+  {
+    "name": "배동현",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 572
+  },
+  {
+    "name": "송지후",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 573
+  },
+  {
+    "name": "안우진",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 574
+  },
+  {
+    "name": "안치홍",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 575
+  },
+  {
+    "name": "알칸타라",
+    "pos": "P",
+    "team": "키움",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 576
+  },
+  {
+    "name": "양현종",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 577
+  },
+  {
+    "name": "오석주",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 578
+  },
+  {
+    "name": "어준서",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 579
+  },
+  {
+    "name": "와일스",
+    "pos": "P",
+    "team": "키움",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 580
+  },
+  {
+    "name": "여동욱",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 581
+  },
+  {
+    "name": "원종현",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 582
+  },
+  {
+    "name": "염승원",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 583
+  },
+  {
+    "name": "유토",
+    "pos": "P",
+    "team": "키움",
+    "note": "아시아쿼터",
+    "nationality": "ASIA",
+    "rookie": false,
+    "id": 584
+  },
+  {
+    "name": "오선진",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 585
+  },
+  {
+    "name": "윤석원",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 586
+  },
+  {
+    "name": "최주환",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 587
+  },
+  {
+    "name": "이준우",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 588
+  },
+  {
+    "name": "최재영",
+    "pos": "C",
+    "team": "키움",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 589
+  },
+  {
+    "name": "이태양",
+    "pos": "P",
+    "team": "키움",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 590
+  },
+  {
+    "name": "박수종",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 591
+  },
+  {
+    "name": "임진묵",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 592
+  },
+  {
+    "name": "박주홍",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 593
+  },
+  {
+    "name": "전준표",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 594
+  },
+  {
+    "name": "박찬혁",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 595
+  },
+  {
+    "name": "정다훈",
+    "pos": "P",
+    "team": "키움",
+    "note": "신인",
+    "nationality": "KOR",
+    "rookie": true,
+    "id": 596
+  },
+  {
+    "name": "브룩스",
+    "pos": "OF",
+    "team": "키움",
+    "note": "외국인",
+    "nationality": "FOREIGN",
+    "rookie": false,
+    "id": 597
+  },
+  {
+    "name": "정세영",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 598
+  },
+  {
+    "name": "이용규",
+    "pos": "OF",
+    "team": "키움",
+    "note": "플레잉코치",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 599
+  },
+  {
+    "name": "김동규",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 600
+  },
+  {
+    "name": "정현우",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 601
+  },
+  {
+    "name": "이주형",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 602
+  },
+  {
+    "name": "김선기",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 603
+  },
+  {
+    "name": "조영건",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 604
+  },
+  {
+    "name": "이형종",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 605
+  },
+  {
+    "name": "김성민",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 606
+  },
+  {
+    "name": "하영민",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 607
+  },
+  {
+    "name": "임병욱",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 608
+  },
+  {
+    "name": "김성진",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 609
+  },
+  {
+    "name": "김건희",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 610
+  },
+  {
+    "name": "임지열",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 611
+  },
+  {
+    "name": "김연주",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 612
+  },
+  {
+    "name": "김동헌",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 613
+  },
+  {
+    "name": "주성원",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 614
+  },
+  {
+    "name": "김윤하",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 615
+  },
+  {
+    "name": "김재현",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 616
+  },
+  {
+    "name": "추재현",
+    "pos": "OF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 617
+  },
+  {
+    "name": "김재웅",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 618
+  },
+  {
+    "name": "박성빈",
+    "pos": "C",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 619
+  },
+  {
+    "name": "박윤성",
+    "pos": "P",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 620
+  },
+  {
+    "name": "김병휘",
+    "pos": "IF",
+    "team": "키움",
+    "note": "",
+    "nationality": "KOR",
+    "rookie": false,
+    "id": 621
+  }
+]
